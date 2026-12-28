@@ -1,0 +1,50 @@
+/* Keep the two shores within frame, including the far lantern. */
+.vm-page .bay.story-bay{background:radial-gradient(ellipse 59% 81% at 78% 46%,#35235c,#181439 59%,#090819 100%)}
+.vm-page .story-bay picture{inset:0 0 0 auto;width:min(67%,1520px);margin:0;display:flex;align-items:center;mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.vm-page .story-bay picture img{display:block;width:100%;height:auto;object-fit:contain;image-rendering:auto;mask-image:linear-gradient(transparent,#000 10%,#000 84%,transparent)}
+.vm-page .story-bay:after{background:linear-gradient(90deg,#080719 0%,#0d0a20ed 23%,#130c2bba 35%,#190d2b5c 45%,transparent 51%),linear-gradient(0deg,#090819 0%,transparent 15%)}
+.vm-page main .vm-feature .vm-line{max-width:min(34vw,466px)}
+.vm-page main .vm-feature:lang(ar) .vm-line{max-width:min(34vw,505px)}
+.vm-page main .vm-feature .vm-words{max-width:min(41vw,660px)}
+.vm-page main .vm-feature #title:lang(en){font-size:min(5.8vw,90px)}
+@media(min-width:2100px){.vm-page .story-bay picture{right:calc((100vw - 2100px)/2);mask-image:linear-gradient(90deg,transparent,#000 21%,#000 94%,transparent)}}
+@media(max-width:1100px) and (min-width:736px){.vm-page main .vm-feature .vm-words{max-width:43vw}.vm-page main .vm-feature .vm-line,.vm-page main .vm-feature:lang(ar) .vm-line{max-width:39vw}.vm-page .story-bay picture{width:65%}}
+@media(max-width:735px){
+.vm-page .bay.story-bay,.vm-page:lang(ar) .bay.story-bay{height:auto;aspect-ratio:2;transform:none}
+.vm-page .story-bay picture,.vm-page .story-bay picture img{width:100%;height:auto;mask-image:none}
+.vm-page .story-bay:after{background:linear-gradient(0deg,#0a0a1c,transparent 15%)}
+.vm-page main .vm-feature .vm-words{max-width:100%;margin-top:.7rem}
+.vm-page main .vm-feature .vm-line,.vm-page main .vm-feature:lang(ar) .vm-line{max-width:36rem}
+.vm-page main .vm-feature #title:lang(en){font-size:clamp(34px,9vw,52px)}
+}
+#night-atlas .nt-hero{grid-template-columns:minmax(0,.94fr) minmax(0,1.36fr)}
+#night-atlas .nt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#night-atlas .nt-hero>a{align-self:stretch;display:flex;align-items:center}
+#night-atlas .nt-hero img{height:100%;object-fit:cover;object-position:62% center}
+#night-atlas .nt-arcade{background:#121024;border:1px solid #49375e;display:flex;gap:clamp(18px,3.2vw,55px);align-items:center;padding-inline-end:20px}
+#night-atlas .nt-arcade .nt-art{width:32%;flex-shrink:0}
+#night-atlas .nt-arcade h3{font-size:clamp(18px,2.1vw,28px);color:#fff1d5;line-height:1.4;margin:4px 0 12px}
+#night-atlas .nt-arcade .nt-routes{display:flex;gap:9px 25px;flex-wrap:wrap}
+#night-atlas .nt-routes a{color:#ffdc87;font-size:16px;display:inline-block;border-bottom:1px solid #ab8655;padding-block:5px}
+#night-atlas .nt-routes a:hover{color:#fff}
+#night-atlas .nt-arcade>div{padding-block:13px}
+#night-atlas .nt-grid a:focus-visible{outline-offset:1px}
+#night-atlas img.nt-pixels{image-rendering:pixelated}
+#night-atlas .nt-grid strong{color:#fff3d7}
+.vm-page main .vm-feature .story-bay picture{pointer-events:none}
+.gh-cover{display:block;margin:22px auto;line-height:0}
+.gh-cover img{width:100%;height:auto;border-radius:4px}
+.gh-chapter{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px auto 34px}
+.gh-chapter p{max-width:53ch;line-height:1.72;margin:0}
+.gh-chapter a{display:inline-block;background:#ffda87;color:#211127;padding:11px 24px;text-decoration:none;font-weight:bold;border-radius:4px}
+@media(max-width:880px){#night-atlas .nt-hero{grid-template-columns:1fr}#night-atlas .nt-hero img{height:auto}#night-atlas .nt-grid strong{font-size:14px;padding:10px 6px;gap:4px}#night-atlas .nt-arcade .nt-art{width:39%}}
+@media(max-width:620px){
+#night-atlas .nt-grid{grid-template-columns:1fr;gap:16px}
+#night-atlas .nt-grid strong{font-size:17px;padding:12px 15px;gap:8px}
+#night-atlas .nt-arcade{padding:0;gap:0;display:block}
+#night-atlas .nt-arcade .nt-art{width:100%;display:block}
+#night-atlas .nt-arcade>div{padding:16px}
+#night-atlas .nt-arcade h3{margin-bottom:4px}
+#night-atlas .nt-routes a{font-size:15px}
+}
+@media(min-width:736px){.vm-page main .vm-feature #title:lang(ar){font-size:min(5.55vw,88px)}}

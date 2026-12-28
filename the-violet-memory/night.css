@@ -1,0 +1,21 @@
+#night-atlas{margin:clamp(34px,6vw,78px) auto;color:#fff6dc;scroll-margin-top:90px}
+#night-atlas *{box-sizing:border-box}
+#night-atlas .nt-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);background:linear-gradient(132deg,#221836,#140e28 68%);border:1px solid #765589;position:relative;align-items:center}
+#night-atlas .nt-copy{padding:clamp(21px,3.4vw,48px)}
+#night-atlas .nt-version{color:#f2d395;font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.16em}
+#night-atlas h2{border:0;margin:10px 0 12px;padding:0;color:#fff2cd;font-size:clamp(31px,3.8vw,55px);line-height:1.26;letter-spacing:normal}
+#night-atlas p{max-width:42ch;color:#e2d5f4;line-height:1.7;margin:0 0 21px;font-size:clamp(15px,1.3vw,18px)}
+#night-atlas a{text-decoration:none;transition:color .15s,border-color .15s}
+#night-atlas a:focus-visible{outline:3px solid #69f8e5;outline-offset:4px}
+#night-atlas .nt-go{display:inline-flex;align-items:center;gap:12px;min-height:47px;padding:10px 20px;background:#ffda87;color:#271134;border:1px solid #ffefbd;border-radius:5px;font-weight:bold;box-shadow:0 3px #b76158}
+#night-atlas .nt-go:hover{background:#ffefbc}
+#night-atlas .nt-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.3vw,18px);margin:16px 0}
+#night-atlas .nt-grid a{display:block;color:#fdf2df;background:#171128;border:1px solid #49375e;border-radius:4px;overflow:hidden}
+#night-atlas .nt-grid a:hover{border-color:#eaca94;color:#ffce70}
+#night-atlas img{width:100%;height:auto;aspect-ratio:16/9;display:block}
+#night-atlas .nt-grid strong{display:flex;gap:9px;align-items:baseline;padding:14px 12px;font-size:clamp(15px,1.26vw,19px);line-height:1.45}
+#night-atlas strong i{font-style:normal;color:#ffd97b;font-size:11px}
+#night-atlas .nt-hero>a{display:block;align-self:center}
+#night-atlas .nt-pixels{image-rendering:pixelated}
+@media(max-width:880px){#night-atlas .nt-hero{grid-template-columns:1fr}#night-atlas .nt-hero>a{grid-row:1}#night-atlas .nt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#night-atlas p{max-width:62ch}}
+@media(max-width:450px){#night-atlas .nt-grid strong{font-size:14px;gap:5px;padding:10px 7px}#night-atlas .nt-go{width:100%;justify-content:center}}
